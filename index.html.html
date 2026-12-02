@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقویم نهایی تبلیغاتی زادمدیا | ۱۴۰۵</title>
+    
+    <!-- فونت وزیرمتن -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    
+    <!-- تیلویند CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        zaad: {
+                            blue: '#0038A8',
+                            dark: '#002673',
+                            light: '#EEF4FF',
+                            accent: '#1D5BFF'
+                        }
+                    },
+                    boxShadow: {
+                        'apple': '0 4px 24px -1px rgba(0, 0, 0, 0.04), 0 2px 8px -1px rgba(0, 0, 0, 0.02)',
+                        'apple-hover': '0 12px 32px -4px rgba(0, 56, 168, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.03)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #FBFBFD;
+            color: #1D1D1F;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* اسکرول‌بار نرم و مینیمال */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D2D2D7;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #86868B;
+        }
+
+        /* پنهان کردن اسکرول‌بار افقی در فیلترهای موبایل */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* بهینه‌سازی اختصاصی برای چاپ و ذخیره PDF */
+        @media print {
+            @page {
+                size: A4 portrait;
+                margin: 12mm;
+            }
+            body {
+                background-color: #FFFFFF !important;
+                color: #000000 !important;
+                font-size: 10pt;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-only {
+                display: block !important;
+            }
+            header {
+                position: static !important;
+                border-bottom: 2px solid #0038A8 !important;
+                background: #FFFFFF !important;
+                padding-bottom: 12px !important;
+                margin-bottom: 16px !important;
+                box-shadow: none !important;
+            }
+            .month-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+                margin-bottom: 20px !important;
+                box-shadow: none !important;
+                border: 1px solid #E5E7EB !important;
+            }
+            .print-table-row {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            .badge-print {
+                border: 1px solid #CBD5E1 !important;
+                background-color: #F8FAFC !important;
+                color: #0F172A !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .zaad-header-accent {
+                background-color: #0038A8 !important;
+                color: #FFFFFF !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-zaad-blue selection:text-white">
+
+    <!-- هدر اصلی با طراحی شیشه‌ای مینیمال -->
+    <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-xl border-b border-gray-200/80 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                
+                <!-- برندینگ و عنوان -->
+                <div class="flex items-center gap-3.5">
+                    <!-- لوگوی گرافیکی مینیمال زادمدیا -->
+                    <div class="zaad-header-accent w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-zaad-blue flex items-center justify-center text-white shadow-sm shrink-0">
+                        <svg class="w-6 h-6 sm:w-7 sm:h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 6h16L4 18h16"/>
+                            <circle cx="19" cy="6" r="1.5" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[11px] font-bold tracking-widest uppercase text-zaad-blue bg-zaad-light px-2.5 py-0.5 rounded-full">ZAAD MEDIA</span>
+                            <span class="text-xs text-gray-400 font-medium hidden sm:inline">• آژانس تبلیغات و استراتژی محتوا</span>
+                        </div>
+                        <h1 class="text-lg sm:text-xl font-extrabold text-gray-900 mt-1 tracking-tight">
+                            تقویم نهایی تبلیغاتی زادمدیا
+                        </h1>
+                        <p class="text-xs sm:text-sm text-gray-500 font-normal">
+                            پاییز و زمستان ۱۴۰۵ و بانک مناسبت‌های تخصصی مشاغل
+                        </p>
+                    </div>
+                </div>
+
+                <!-- دکمه‌های عملیاتی (چاپ / PDF) -->
+                <div class="flex items-center gap-2.5 no-print self-start sm:self-center">
+                    <button onclick="window.print()" class="group inline-flex items-center gap-2 bg-zaad-blue hover:bg-zaad-dark active:scale-[0.98] text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition-all shadow-sm cursor-pointer">
+                        <svg class="w-4 h-4 text-white/90 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                        </svg>
+                        <span>چاپ / ذخیره PDF</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- بخش ابزارهای جستجو و فیلتر -->
+    <section class="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-2 no-print">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-apple border border-gray-100 space-y-4">
+            
+            <!-- نوار جستجوی زنده -->
+            <div class="relative">
+                <div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none">
+                    <svg class="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                </div>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="جستجوی سریع بر اساس مناسبت، کاربرد تبلیغاتی (مثلاً: کافه، پوشاک، فناوری) یا شغل (مثلاً: پرستار، مهندس)..." 
+                    class="w-full bg-gray-50/80 hover:bg-gray-100/70 focus:bg-white text-gray-900 placeholder-gray-400 text-sm rounded-xl pr-11 pl-10 py-3 border border-gray-200/80 focus:border-zaad-blue focus:ring-4 focus:ring-zaad-blue/10 outline-none transition-all"
+                >
+                <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute inset-y-0 left-0 pl-3.5 items-center text-gray-400 hover:text-gray-600 cursor-pointer" title="پاک کردن جستجو">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- دکمه‌های فیلتر سریع -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+                <div id="filterContainer" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
+                    <!-- دکمه‌ها توسط جاوااسکریپت رندر می‌شوند -->
+                </div>
+                <div class="text-xs text-gray-500 font-medium shrink-0 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-zaad-blue inline-block"></span>
+                    <span id="resultsCount">در حال بارگذاری...</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- محتوای اصلی تقویم -->
+    <main id="calendarContainer" class="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 flex-grow">
+        <!-- بخش‌های تقویم توسط جاوااسکریپت رندر می‌شوند -->
+    </main>
+
+    <!-- پیام عدم یافتن نتیجه -->
+    <div id="emptyState" class="hidden max-w-md mx-auto text-center py-16 px-4">
+        <div class="w-16 h-16 bg-zaad-light text-zaad-blue rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+        </div>
+        <h3 class="text-base font-bold text-gray-900 mb-1">موردی یافت نشد</h3>
+        <p class="text-sm text-gray-500 mb-4">هیچ مناسبتی با عبارت جستجو شده مطابقت ندارد. فیلترها را تغییر دهید.</p>
+        <button onclick="resetAllFilters()" class="text-sm font-semibold text-zaad-blue hover:text-zaad-dark bg-zaad-light px-4 py-2 rounded-xl transition-colors cursor-pointer">
+            نمایش همه مناسبت‌ها
+        </button>
+    </div>
+
+    <!-- فوتر -->
+    <footer class="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 mt-4 border-t border-gray-200/70">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+            <div class="flex items-center gap-2">
+                <span class="font-bold text-zaad-blue">ZAAD MEDIA</span>
+                <span>|</span>
+                <span>تقویم جامع محتوا و کمپین‌های تبلیغاتی سال ۱۴۰۵</span>
+            </div>
+            <div>
+                طراحی شده برای برنامه‌ریزی دقیق کمپین‌های برندینگ و فروش
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // داده‌های جامع و دقیق تقویم تبلیغاتی زادمدیا
+        const calendarData = [
+            {
+                id: 'azar',
+                title: 'آذر ۱۴۰۵',
+                subtitle: 'پایان پاییز و فرصت‌های طلایی کمپین‌های فروش و فرهنگی',
+                type: 'monthly',
+                badgeColor: 'bg-amber-50 text-amber-800 border-amber-200/60',
+                items: [
+                    { date: '۱۲ آذر، پنجشنبه', title: 'روز جهانی افراد دارای معلولیت', usage: 'مراکز توان‌بخشی و خدماتی' },
+                    { date: '۱۴ آذر، شنبه', title: 'روز جهانی داوطلبان', usage: 'خیریه‌ها و سازمان‌ها' },
+                    { date: '۱۶ آذر، دوشنبه', title: 'روز دانشجو', usage: 'آموزشگاه‌ها، فروشگاه‌ها، کافه‌ها' },
+                    { date: '۱۹ آذر، پنجشنبه', title: 'روز جهانی حقوق بشر', usage: 'برندهای اجتماعی' },
+                    { date: '۲۰ آذر، جمعه', title: 'روز جهانی کوهستان', usage: 'گردشگری و طبیعت‌گردی' },
+                    { date: '۲۵ آذر، چهارشنبه', title: 'روز پژوهش و فناوری', usage: 'شرکت‌های فناوری و آموزشی' },
+                    { date: '۲۷ آذر، جمعه', title: 'روز جهانی زبان عربی', usage: 'آموزشگاه‌های زبان' },
+                    { date: '۳۰ آذر، دوشنبه', title: 'شب یلدا', usage: 'کمپین بزرگ فروش و هدیه' }
+                ]
+            },
+            {
+                id: 'dey',
+                title: 'دی ۱۴۰۵',
+                subtitle: 'آغاز زمستان، سال نو میلادی و اعیاد مذهبی',
+                type: 'monthly',
+                badgeColor: 'bg-sky-50 text-sky-800 border-sky-200/60',
+                items: [
+                    { date: '۴ دی، جمعه', title: 'کریسمس', usage: 'فروشگاه‌ها، پوشاک و هدایا' },
+                    { date: '۱۱ دی، جمعه', title: 'آغاز سال نو میلادی', usage: 'برندینگ و کمپین سال نو' },
+                    { date: '۱۴ دی، دوشنبه', title: 'روز جهانی خط بریل', usage: 'مراکز آموزشی و توان‌بخشی' },
+                    { date: '۱۶ دی، چهارشنبه', title: 'مبعث پیامبر اکرم (ص)', usage: 'محتوای مناسبتی مذهبی' },
+                    { date: '۲۲ دی، سه‌شنبه', title: 'ولادت امام حسین (ع) و روز پاسدار', usage: 'محتوای مناسبتی' },
+                    { date: '۲۳ دی، چهارشنبه', title: 'ولادت حضرت ابوالفضل (ع) و روز جانباز', usage: 'محتوای مناسبتی' },
+                    { date: '۲۴ دی، پنجشنبه', title: 'ولادت امام سجاد (ع)', usage: 'محتوای مناسبتی' },
+                    { date: '۳۰ دی، چهارشنبه', title: 'ولادت حضرت علی‌اکبر (ع) و روز جوان', usage: 'جوانان، پوشاک، ورزش و آموزش' }
+                ]
+            },
+            {
+                id: 'bahman',
+                title: 'بهمن ۱۴۰۵',
+                subtitle: 'مناسبت‌های ملی، علمی، سلامت و کمپین‌های هدیه',
+                type: 'monthly',
+                badgeColor: 'bg-indigo-50 text-indigo-800 border-indigo-200/60',
+                items: [
+                    { date: '۴ بهمن، یکشنبه', title: 'ولادت امام زمان (عج) و نیمه شعبان', usage: 'کمپین مناسبتی' },
+                    { date: '۴ بهمن، یکشنبه', title: 'روز جهانی آموزش', usage: 'آموزشگاه‌ها و مدارس' },
+                    { date: '۶ بهمن، سه‌شنبه', title: 'روز جهانی گمرک', usage: 'بازرگانی و تجارت' },
+                    { date: '۱۲ بهمن، دوشنبه', title: 'آغاز دهه فجر', usage: 'کمپین‌های مناسبتی' },
+                    { date: '۱۴ بهمن، چهارشنبه', title: 'روز فناوری فضایی', usage: 'فناوری و آموزش' },
+                    { date: '۱۵ بهمن، پنجشنبه', title: 'روز جهانی سرطان', usage: 'مراکز درمانی و سلامت' },
+                    { date: '۲۲ بهمن، پنجشنبه', title: 'روز جهانی زنان و دختران در علم', usage: 'آموزش و فناوری' },
+                    { date: '۲۴ بهمن، شنبه', title: 'روز جهانی رادیو', usage: 'رسانه و تولید محتوا' },
+                    { date: '۲۵ بهمن، یکشنبه', title: 'ولنتاین', usage: 'گل‌فروشی، کافه، طلا و جواهر، هدیه و پوشاک' }
+                ]
+            },
+            {
+                id: 'esfand',
+                title: 'اسفند ۱۴۰۵',
+                subtitle: 'اوج خریدهای پایان سال، عید فطر و آماده‌سازی کمپین‌های نوروزی',
+                type: 'monthly',
+                badgeColor: 'bg-emerald-50 text-emerald-800 border-emerald-200/60',
+                items: [
+                    { date: '۵ اسفند، چهارشنبه', title: 'روز مهندس', usage: 'شرکت‌های مهندسی و ساختمانی' },
+                    { date: '۱۲ اسفند، چهارشنبه', title: 'روز جهانی حیات وحش', usage: 'دامپزشکی و محیط زیست' },
+                    { date: '۱۳ اسفند، پنجشنبه', title: 'روز جهانی شنوایی', usage: 'کلینیک‌های شنوایی' },
+                    { date: '۱۴ اسفند، جمعه', title: 'روز جهانی مهندسی', usage: 'شرکت‌های فنی و مهندسی' },
+                    { date: '۱۵ اسفند، شنبه', title: 'روز درختکاری', usage: 'گل‌فروشی و فضای سبز' },
+                    { date: '۱۷ اسفند، دوشنبه', title: 'روز جهانی زن', usage: 'پوشاک، زیبایی، هدیه و برندهای زنانه' },
+                    { date: '۱۹ اسفند، چهارشنبه', title: 'عید فطر', usage: 'کمپین عید و خرید' },
+                    { date: '۲۰ اسفند، پنجشنبه', title: 'روز جهانی لوله‌کشی', usage: 'تأسیسات و خدمات فنی' },
+                    { date: '۲۱ اسفند، جمعه', title: 'روز بزرگداشت نظامی گنجوی', usage: 'فرهنگی و آموزشی' },
+                    { date: '۲۳ اسفند، یکشنبه', title: 'روز جهانی عدد پی', usage: 'آموزش و فناوری' },
+                    { date: '۲۴ اسفند، دوشنبه', title: 'روز جهانی حقوق مصرف‌کننده', usage: 'فروشگاه‌ها و تجارت الکترونیک' },
+                    { date: '۲۵ اسفند، سه‌شنبه', title: 'روز جهانی مددکاری اجتماعی', usage: 'مراکز خدمات اجتماعی' },
+                    { date: '۲۸ اسفند، جمعه', title: 'چهارشنبه‌سوری', usage: 'کمپین نوروزی و سرگرمی' },
+                    { date: '۲۹ اسفند، شنبه', title: 'روز ملی شدن صنعت نفت', usage: 'محتوای صنعتی و تاریخی' },
+                    { date: '۲۹ اسفند، شنبه', title: 'روز جهانی شادی', usage: 'کافه، تفریح، سرگرمی و گردشگری' }
+                ]
+            },
+            {
+                id: 'professions',
+                title: 'روزهای تخصصی مشاغل برای بانک محتوایی',
+                subtitle: 'تقویم سالانه مناسبت‌های صنفی و حرفه‌ای جهت تبریک و ارتباط با مخاطبان B2B و B2C',
+                type: 'professions',
+                badgeColor: 'bg-zaad-light text-zaad-blue border-blue-200/60',
+                items: [
+                    { profession: 'پرستار', date: '۱۲ مه', title: 'روز جهانی پرستار' },
+                    { profession: 'پزشک خانواده', date: '۱۹ مه', title: 'روز جهانی پزشک خانواده' },
+                    { profession: 'ماما', date: '۵ مه', title: 'روز جهانی ماما' },
+                    { profession: 'داروساز', date: '۲۵ سپتامبر', title: 'روز جهانی داروساز' },
+                    { profession: 'معلم', date: '۵ اکتبر', title: 'روز جهانی معلم' },
+                    { profession: 'روان‌شناس و روان‌پزشک', date: '۱۰ اکتبر', title: 'روز جهانی سلامت روان' },
+                    { profession: 'حسابدار', date: '۱۰ نوامبر', title: 'روز جهانی حسابداری' },
+                    { profession: 'مهندس', date: '۴ مارس', title: 'روز جهانی مهندسی' },
+                    { profession: 'دندان‌پزشک', date: '۲۰ مارس', title: 'روز جهانی سلامت دهان و دندان' },
+                    { profession: 'دامپزشک', date: 'آخرین شنبه آوریل', title: 'روز جهانی دامپزشکی' },
+                    { profession: 'کارگر', date: '۱ مه', title: 'روز جهانی کارگر' },
+                    { profession: 'خبرنگار', date: '۳ مه', title: 'روز جهانی آزادی مطبوعات' },
+                    { profession: 'عکاس', date: '۱۹ اوت', title: 'روز جهانی عکاسی' },
+                    { profession: 'مترجم', date: '۳۰ سپتامبر', title: 'روز جهانی ترجمه' },
+                    { profession: 'گرافیست', date: '۲۷ آوریل', title: 'روز جهانی طراحی' }
+                ]
+            }
+        ];
+
+        // وضعیت‌های فیلتر و جستجو
+        let activeFilter = 'all';
+        let searchQuery = '';
+
+        // گزینه‌های دکمه‌های فیلتر
+        const filterButtons = [
+            { id: 'all', label: 'همه بخش‌ها' },
+            { id: 'azar', label: 'آذر ۱۴۰۵' },
+            { id: 'dey', label: 'دی ۱۴۰۵' },
+            { id: 'bahman', label: 'بهمن ۱۴۰۵' },
+            { id: 'esfand', label: 'اسفند ۱۴۰۵' },
+            { id: 'professions', label: 'روزهای تخصصی مشاغل' }
+        ];
+
+        // نرمال‌سازی حروف فارسی و عربی برای جستجوی دقیق‌تر
+        function normalizeText(text) {
+            if (!text) return '';
+            return text
+                .toString()
+                .toLowerCase()
+                .replace(/ي/g, 'ی')
+                .replace(/ك/g, 'ک')
+                .replace(/آ/g, 'ا')
+                .replace(/[\u064B-\u065F]/g, '') // حذف اعراب
+                .trim();
+        }
+
+        // تجزیه کاربردهای تبلیغاتی به تگ‌های مجزا برای خوانایی بالاتر
+        function renderUsageTags(usageString) {
+            const parts = usageString.split('،').map(s => s.trim()).filter(Boolean);
+            return parts.map(part => `
+                <span class="badge-print inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-zaad-light/80 text-zaad-blue border border-zaad-blue/15">
+                    ${part}
+                </span>
+            `).join('');
+        }
+
+        // رندر کردن دکمه‌های فیلتر
+        function renderFilters() {
+            const container = document.getElementById('filterContainer');
+            container.innerHTML = filterButtons.map(btn => {
+                const isActive = activeFilter === btn.id;
+                const activeClasses = isActive 
+                    ? 'bg-zaad-blue text-white shadow-sm border-zaad-blue' 
+                    : 'bg-gray-100/80 text-gray-600 hover:bg-gray-200/70 hover:text-gray-900 border-transparent';
+                
+                return `
+                    <button 
+                        onclick="setFilter('${btn.id}')"
+                        class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border whitespace-nowrap transition-all cursor-pointer ${activeClasses}"
+                    >
+                        ${btn.label}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        // تغییر فیلتر فعال
+        function setFilter(filterId) {
+            activeFilter = filterId;
+            renderFilters();
+            renderCalendar();
+        }
+
+        // پاک کردن جستجو
+        function clearSearch() {
+            const input = document.getElementById('searchInput');
+            input.value = '';
+            searchQuery = '';
+            document.getElementById('clearSearchBtn').classList.add('hidden');
+            document.getElementById('clearSearchBtn').classList.remove('flex');
+            renderCalendar();
+            input.focus();
+        }
+
+        // بازنشانی کامل فیلترها
+        function resetAllFilters() {
+            activeFilter = 'all';
+            clearSearch();
+            renderFilters();
+            renderCalendar();
+        }
+
+        // رندر کردن محتوای اصلی تقویم
+        function renderCalendar() {
+            const container = document.getElementById('calendarContainer');
+            const emptyState = document.getElementById('emptyState');
+            const resultsCountEl = document.getElementById('resultsCount');
+            
+            const normalizedQuery = normalizeText(searchQuery);
+            let totalMatchedItems = 0;
+            let htmlOutput = '';
+
+            calendarData.forEach(section => {
+                // فیلتر بر اساس تب انتخاب شده
+                if (activeFilter !== 'all' && section.id !== activeFilter) {
+                    return;
+                }
+
+                // فیلتر کردن آیتم‌های داخل هر بخش بر اساس جستجو
+                const filteredItems = section.items.filter(item => {
+                    if (!normalizedQuery) return true;
+                    const searchableContent = normalizeText(
+                        `${item.date || ''} ${item.title || ''} ${item.usage || ''} ${item.profession || ''} ${section.title}`
+                    );
+                    return searchableContent.includes(normalizedQuery);
+                });
+
+                if (filteredItems.length === 0) {
+                    return;
+                }
+
+                totalMatchedItems += filteredItems.length;
+
+                // ساخت ساختار هر بخش (ماه یا بانک مشاغل)
+                if (section.type === 'monthly') {
+                    htmlOutput += `
+                        <section class="month-section bg-white rounded-3xl shadow-apple border border-gray-100 overflow-hidden transition-all">
+                            <!-- هدر بخش -->
+                            <div class="px-5 sm:px-7 py-5 border-b border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-gradient-to-l from-gray-50/70 to-white">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-2.5 h-7 rounded-full bg-zaad-blue"></div>
+                                    <div>
+                                        <h2 class="text-lg sm:text-xl font-extrabold text-gray-900">${section.title}</h2>
+                                        <p class="text-xs text-gray-500 mt-0.5">${section.subtitle}</p>
+                                    </div>
+                                </div>
+                                <span class="self-start sm:self-center text-xs font-semibold text-zaad-blue bg-zaad-light px-3 py-1 rounded-full">
+                                    ${filteredItems.length} مناسبت
+                                </span>
+                            </div>
+
+                            <!-- نمای جدول برای دسکتاپ و تبلت -->
+                            <div class="hidden md:block overflow-x-auto">
+                                <table class="w-full text-right border-collapse">
+                                    <thead>
+                                        <tr class="bg-gray-50/70 text-gray-500 text-xs font-bold border-b border-gray-100">
+                                            <th class="py-3.5 px-7 w-48">تاریخ و روز هفته</th>
+                                            <th class="py-3.5 px-4 w-72">مناسبت</th>
+                                            <th class="py-3.5 px-7">کاربرد تبلیغاتی و صنف هدف</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-gray-100 text-sm">
+                                        ${filteredItems.map(item => `
+                                            <tr class="print-table-row hover:bg-zaad-light/25 transition-colors group">
+                                                <td class="py-4 px-7 font-bold text-zaad-blue whitespace-nowrap">
+                                                    ${item.date}
+                                                </td>
+                                                <td class="py-4 px-4 font-bold text-gray-900">
+                                                    ${item.title}
+                                                </td>
+                                                <td class="py-4 px-7">
+                                                    <div class="flex flex-wrap gap-1.5">
+                                                        ${renderUsageTags(item.usage)}
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        `).join('')}
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <!-- نمای کارتی برای موبایل -->
+                            <div class="md:hidden divide-y divide-gray-100">
+                                ${filteredItems.map(item => `
+                                    <div class="p-4 sm:p-5 space-y-2.5 hover:bg-gray-50/50 transition-colors">
+                                        <div class="flex items-center justify-between gap-2">
+                                            <span class="text-xs font-bold text-zaad-blue bg-zaad-light px-2.5 py-1 rounded-lg">
+                                                ${item.date}
+                                            </span>
+                                        </div>
+                                        <h3 class="text-base font-bold text-gray-900 leading-snug">
+                                            ${item.title}
+                                        </h3>
+                                        <div class="flex flex-wrap gap-1.5 pt-1">
+                                            ${renderUsageTags(item.usage)}
+                                        </div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </section>
+                    `;
+                } else {
+                    // بخش روزهای تخصصی مشاغل
+                    htmlOutput += `
+                        <section class="month-section bg-white rounded-3xl shadow-apple border border-gray-100 overflow-hidden transition-all">
+                            <!-- هدر بخش مشاغل -->
+                            <div class="px-5 sm:px-7 py-5 border-b border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-gradient-to-l from-zaad-light/50 to-white">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-2.5 h-7 rounded-full bg-zaad-blue"></div>
+                                    <div>
+                                        <h2 class="text-lg sm:text-xl font-extrabold text-gray-900">${section.title}</h2>
+                                        <p class="text-xs text-gray-500 mt-0.5">${section.subtitle}</p>
+                                    </div>
+                                </div>
+                                <span class="self-start sm:self-center text-xs font-semibold text-zaad-blue bg-white border border-zaad-blue/20 px-3 py-1 rounded-full">
+                                    ${filteredItems.length} عنوان شغلی
+                                </span>
+                            </div>
+
+                            <!-- گرید کارت‌های تمیز مشاغل -->
+                            <div class="p-5 sm:p-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                                ${filteredItems.map(item => `
+                                    <div class="print-table-row group rounded-2xl p-4 bg-gray-50/60 hover:bg-white border border-gray-200/70 hover:border-zaad-blue/30 hover:shadow-apple-hover transition-all flex flex-col justify-between gap-3">
+                                        <div class="flex items-start justify-between gap-2">
+                                            <span class="badge-print inline-flex items-center px-3 py-1 rounded-xl text-xs font-extrabold bg-zaad-blue text-white">
+                                                ${item.profession}
+                                            </span>
+                                            <span class="text-xs font-bold text-gray-500 bg-white px-2.5 py-1 rounded-lg border border-gray-200/80">
+                                                ${item.date}
+                                            </span>
+                                        </div>
+                                        <div class="pt-1">
+                                            <h3 class="text-sm font-bold text-gray-900 group-hover:text-zaad-blue transition-colors">
+                                                ${item.title}
+                                            </h3>
+                                        </div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </section>
+                    `;
+                }
+            });
+
+            // به‌روزرسانی رابط کاربری
+            if (totalMatchedItems === 0) {
+                container.innerHTML = '';
+                container.classList.add('hidden');
+                emptyState.classList.remove('hidden');
+                resultsCountEl.textContent = '۰ مناسبت یافت شد';
+            } else {
+                container.innerHTML = htmlOutput;
+                container.classList.remove('hidden');
+                emptyState.classList.add('hidden');
+                resultsCountEl.textContent = `نمایش ${totalMatchedItems} مناسبت`;
+            }
+        }
+
+        // رویداد تایپ در نوار جستجو
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            searchQuery = e.target.value;
+            const clearBtn = document.getElementById('clearSearchBtn');
+            if (searchQuery.trim().length > 0) {
+                clearBtn.classList.remove('hidden');
+                clearBtn.classList.add('flex');
+            } else {
+                clearBtn.classList.add('hidden');
+                clearBtn.classList.remove('flex');
+            }
+            renderCalendar();
+        });
+
+        // راه‌اندازی اولیه صفحه
+        window.addEventListener('DOMContentLoaded', () => {
+            renderFilters();
+            renderCalendar();
+        });
+    </script>
+</body>
+</html>
